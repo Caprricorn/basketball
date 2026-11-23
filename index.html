@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>БК ВЫСОТА — Баскетбольная секция для детей и взрослых</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" aria-label="БК ВЫСОТА — На главную">
+        <span class="logo__badge" aria-hidden="true"></span>
+        <span class="logo__text">БК ВЫСОТА</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="#hero" class="nav__link">Главная</a></li>
+          <li><a href="#about" class="nav__link">О секции</a></li>
+          <li><a href="#history" class="nav__link">История</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__media" aria-hidden="true">
+        <img
+          src="images.jpg"
+          alt="Баскетбольный мяч и сетка"
+          class="hero__img"
+        >
+        <div class="hero__white-mask"></div>
+      </div>
+
+      <div class="container hero__container">
+        <div class="hero__content">
+          <span class="hero__eyebrow">Набор открыт · Сезон 2025/2026</span>
+          <h1 class="hero__title">
+            Выйди на новый уровень игры в <span class="text-accent">БК ВЫСОТА</span>
+          </h1>
+          <p class="hero__subtitle">
+            Профессиональные тренировки по баскетболу для детей от 7 лет и взрослых любого уровня подготовки. Современный паркет, системный подход и командный дух.
+          </p>
+          <div class="hero__actions">
+            <button type="button" class="btn btn--primary btn--lg js-open-modal">
+              Записаться
+            </button>
+            <a href="#about" class="btn btn--outline btn--lg">Подробнее о секции</a>
+          </div>
+          <dl class="hero__stats">
+            <div class="hero__stat">
+              <dt>8+ лет</dt>
+              <dd>успешной работы клуба</dd>
+            </div>
+            <div class="hero__stat">
+              <dt>450+</dt>
+              <dd>воспитанников в группах</dd>
+            </div>
+            <div class="hero__stat">
+              <dt>3 зала</dt>
+              <dd>с сертифицированным паркетом</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light" id="about">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__tag">О секции</span>
+          <h2 class="section__title">Всё для уверенного прогресса на площадке</h2>
+          <p class="section__desc">
+            Мы объединяем классическую баскетбольную школу и современные методики физической подготовки.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Тренерский состав</h3>
+            <p class="card__text">
+              Мастера спорта, бывшие игроки профессиональных лиг и сертифицированные детские тренеры с опытом от 6 лет. Индивидуальный разбор техники каждого игрока.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="16" rx="2"/>
+                <line x1="12" y1="4" x2="12" y2="20"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Профессиональный зал</h3>
+            <p class="card__text">
+              Амортизирующий кленовый паркет, профессиональные стойки и кольца с отрывным механизмом, просторные раздевалки, душевые и свежий инвентарь.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"/>
+                <polyline points="12 7 12 12 15 15"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Удобное расписание</h3>
+            <p class="card__text">
+              Утренние, дневные и вечерние тренировки 6 дней в неделю. Возможность совмещать занятия со школой, вузом или работой, а по выходным — игровые спарринги.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M2 12h20"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Группы для детей и взрослых</h3>
+            <p class="card__text">
+              Распределение по возрасту и уровню: детские секции (7–11 и 12–17 лет), любительские взрослые группы 18+ с нуля и команды для участия в городских лигах.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="history">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__tag">История клуба</span>
+          <h2 class="section__title">Путь от дворовой площадки до чемпионских кубков</h2>
+          <p class="section__desc">
+            Ключевые этапы развития баскетбольной секции «БК ВЫСОТА» и главные достижения наших команд.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item">
+            <div class="timeline__year">2017</div>
+            <div class="timeline__content">
+              <h3 class="timeline__title">Основание секции и первые 25 учеников</h3>
+              <p class="timeline__text">
+                Два тренера-энтузиаста арендовали первый школьный зал и набрали две группы — подростковую и любительскую. За первый год состав вырос втрое.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__year">2019</div>
+            <div class="timeline__content">
+              <h3 class="timeline__title">Первая победа в региональной юношеской лиге</h3>
+              <p class="timeline__text">
+                Юношеская сборная U-15 завоевала золотые медали областного первенства, пройдя плей-офф без единого поражения.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__year">2022</div>
+            <div class="timeline__content">
+              <h3 class="timeline__title">Открытие собственной арены с паркетом</h3>
+              <p class="timeline__text">
+                Клуб получил основную тренировочную базу на ул. Спортивной: полноразмерная площадка, тренажерная зона для ОФП и трибуны для болельщиков.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__year">2025</div>
+            <div class="timeline__content">
+              <h3 class="timeline__title">Статус ведущей секции города</h3>
+              <p class="timeline__text">
+                Более 450 активных игроков в 14 группах, регулярные выездные сборы, взрослые команды в Дивизионе «А» и 12 выпускников в студенческих сборных.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <span class="logo__badge logo__badge--sm" aria-hidden="true"></span>
+          <span>БК ВЫСОТА</span>
+        </div>
+        <p class="footer__address">г. Москва, ул. Спортивная, д. 18, корп. 2 · Ежедневно 08:00–22:30</p>
+        <p class="footer__contacts">
+          <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+          <span aria-hidden="true">·</span>
+          <a href="mailto:info@bk-vysota.ru">info@bk-vysota.ru</a>
+        </p>
+      </div>
+
+      <div class="footer__cta">
+        <p class="footer__cta-label">Первая пробная тренировка — бесплатно</p>
+        <button type="button" class="btn btn--primary js-open-modal">Записаться</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальное окно записи -->
+  <div class="modal" id="signup-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="document">
+      <button type="button" class="modal__close" aria-label="Закрыть окно" data-close-modal>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <div class="modal__header">
+        <span class="modal__tag">Запись на тренировку</span>
+        <h2 class="modal__title" id="modal-title">Анкета участника</h2>
+        <p class="modal__subtitle">Выберите возрастную категорию и оставьте контакты для связи.</p>
+      </div>
+
+      <form class="modal__form" id="signup-form" novalidate>
+        <div class="age-switch" role="radiogroup" aria-label="Возрастная категория">
+          <label class="age-switch__option">
+            <input type="radio" name="ageGroup" value="adult" checked>
+            <span>От 18 лет</span>
+          </label>
+          <label class="age-switch__option">
+            <input type="radio" name="ageGroup" value="child">
+            <span>До 18 лет</span>
+          </label>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="participant-name" id="name-label">ФИО</label>
+          <input
+            type="text"
+            class="form-input"
+            id="participant-name"
+            name="fullName"
+            placeholder="Иванов Иван Иванович"
+            required
+            autocomplete="name"
+          >
+          <span class="form-error" id="name-error" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="participant-phone" id="phone-label">Номер телефона</label>
+          <input
+            type="tel"
+            class="form-input"
+            id="participant-phone"
+            name="phone"
+            placeholder="+7 (999) 000-00-00"
+            required
+            autocomplete="tel"
+          >
+          <span class="form-error" id="phone-error" aria-live="polite"></span>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+
+        <div class="form-success" id="form-success" role="status" aria-live="polite" hidden>
+          Заявка принята! Мы свяжемся с вами в ближайшее время (демо-режим)
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const navToggle = document.querySelector('.nav-toggle');
+      const mainNav = document.getElementById('main-nav');
+      const navLinks = document.querySelectorAll('.nav__link');
+
+      if (navToggle && mainNav) {
+        navToggle.addEventListener('click', () => {
+          const isOpen = mainNav.classList.toggle('nav--open');
+          navToggle.classList.toggle('nav-toggle--active', isOpen);
+          navToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        navLinks.forEach((link) => {
+          link.addEventListener('click', () => {
+            mainNav.classList.remove('nav--open');
+            navToggle.classList.remove('nav-toggle--active');
+            navToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      const modal = document.getElementById('signup-modal');
+      const openModalBtns = document.querySelectorAll('.js-open-modal');
+      const closeModalTargets = modal.querySelectorAll('[data-close-modal]');
+      const form = document.getElementById('signup-form');
+      const ageRadios = form.querySelectorAll('input[name="ageGroup"]');
+      const nameLabel = document.getElementById('name-label');
+      const phoneLabel = document.getElementById('phone-label');
+      const nameInput = document.getElementById('participant-name');
+      const phoneInput = document.getElementById('participant-phone');
+      const nameError = document.getElementById('name-error');
+      const phoneError = document.getElementById('phone-error');
+      const formSuccess = document.getElementById('form-success');
+
+      let lastFocusedElement = null;
+
+      function updateAgeFields(ageValue) {
+        if (ageValue === 'child') {
+          nameLabel.textContent = 'ФИО ребёнка';
+          nameInput.placeholder = 'Иванов Артём Иванович';
+          phoneLabel.textContent = 'Номер телефона родителя';
+          phoneInput.placeholder = '+7 (999) 000-00-00';
+        } else {
+          nameLabel.textContent = 'ФИО';
+          nameInput.placeholder = 'Иванов Иван Иванович';
+          phoneLabel.textContent = 'Номер телефона';
+          phoneInput.placeholder = '+7 (999) 000-00-00';
+        }
+        clearErrors();
+      }
+
+      function clearErrors() {
+        nameError.textContent = '';
+        phoneError.textContent = '';
+        nameInput.classList.remove('form-input--error');
+        phoneInput.classList.remove('form-input--error');
+      }
+
+      function openModal() {
+        lastFocusedElement = document.activeElement;
+        modal.hidden = false;
+        requestAnimationFrame(() => {
+          modal.classList.add('modal--visible');
+        });
+        document.body.style.overflow = 'hidden';
+        nameInput.focus();
+      }
+
+      function closeModal() {
+        modal.classList.remove('modal--visible');
+        document.body.style.overflow = '';
+        setTimeout(() => {
+          modal.hidden = true;
+        }, 200);
+        if (lastFocusedElement) {
+          lastFocusedElement.focus();
+        }
+      }
+
+      openModalBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          formSuccess.hidden = true;
+          clearErrors();
+          openModal();
+        });
+      });
+
+      closeModalTargets.forEach((el) => {
+        el.addEventListener('click', closeModal);
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !modal.hidden) {
+          closeModal();
+        }
+      });
+
+      ageRadios.forEach((radio) => {
+        radio.addEventListener('change', (event) => {
+          updateAgeFields(event.target.value);
+        });
+      });
+
+      nameInput.addEventListener('input', () => {
+        if (nameInput.value.trim()) {
+          nameError.textContent = '';
+          nameInput.classList.remove('form-input--error');
+        }
+      });
+
+      phoneInput.addEventListener('input', () => {
+        if (phoneInput.value.trim()) {
+          phoneError.textContent = '';
+          phoneInput.classList.remove('form-input--error');
+        }
+      });
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        clearErrors();
+        formSuccess.hidden = true;
+
+        const nameVal = nameInput.value.trim();
+        const phoneVal = phoneInput.value.trim();
+        const phoneDigits = phoneVal.replace(/\D/g, '');
+        let hasError = false;
+
+        if (nameVal.length < 2) {
+          nameError.textContent = 'Пожалуйста, заполните поле корректно';
+          nameInput.classList.add('form-input--error');
+          hasError = true;
+        }
+
+        if (phoneDigits.length < 7) {
+          phoneError.textContent = 'Введите корректный номер телефона';
+          phoneInput.classList.add('form-input--error');
+          hasError = true;
+        }
+
+        if (hasError) {
+          return;
+        }
+
+        formSuccess.hidden = false;
+        form.reset();
+        updateAgeFields('adult');
+      });
+    })();
+  </script>
+</body>
+</html>
