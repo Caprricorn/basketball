@@ -212,6 +212,9 @@
           <span aria-hidden="true">·</span>
           <a href="mailto:info@bk-vysota.ru">info@bk-vysota.ru</a>
         </p>
+        <p class="footer__legal">
+          <a href="privacy.html">Политика обработки персональных данных</a>
+        </p>
       </div>
 
       <div class="footer__cta">
@@ -277,7 +280,21 @@
           >
           <span class="form-error" id="phone-error" aria-live="polite"></span>
         </div>
+        <div class="form-checkboxes">
+          <label class="checkbox-label">
+            <input type="checkbox" id="consent-pd" name="consentPd" required>
+            <span>
+              Я даю согласие на обработку персональных данных в соответствии с
+              <a href="privacy.html" target="_blank" rel="noopener noreferrer">Политикой конфиденциальности</a>
+            </span>
+          </label>
+          <span class="form-error" id="consent-error" aria-live="polite"></span>
 
+          <label class="checkbox-label">
+            <input type="checkbox" id="consent-news" name="consentNews">
+            <span>Согласен получать уведомления о тренировках и новостях клуба</span>
+          </label>
+        </div>
         <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
 
         <div class="form-success" id="form-success" role="status" aria-live="polite" hidden>
@@ -285,6 +302,15 @@
         </div>
       </form>
     </div>
+  </div>
+
+  <!-- Cookie-баннер -->
+  <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Уведомление о cookie" hidden>
+    <p class="cookie-banner__text">
+      Мы используем файлы cookie для корректной работы сайта. Продолжая пользоваться сайтом, вы соглашаетесь с
+      <a href="privacy.html">Политикой конфиденциальности</a>.
+    </p>
+    <button type="button" class="btn btn--primary cookie-banner__btn" id="cookie-accept">Понятно</button>
   </div>
 
   <script>
@@ -320,6 +346,8 @@
       const phoneInput = document.getElementById('participant-phone');
       const nameError = document.getElementById('name-error');
       const phoneError = document.getElementById('phone-error');
+      const consentPd = document.getElementById('consent-pd');
+      const consentError = document.getElementById('consent-error');
       const formSuccess = document.getElementById('form-success');
 
       let lastFocusedElement = null;
@@ -342,6 +370,7 @@
       function clearErrors() {
         nameError.textContent = '';
         phoneError.textContent = '';
+        consentError.textContent = '';
         nameInput.classList.remove('form-input--error');
         phoneInput.classList.remove('form-input--error');
       }
@@ -404,6 +433,11 @@
           phoneInput.classList.remove('form-input--error');
         }
       });
+      consentPd.addEventListener('change', () => {
+        if (consentPd.checked) {
+          consentError.textContent = '';
+        }
+      });
 
       form.addEventListener('submit', (event) => {
         event.preventDefault();
@@ -427,6 +461,11 @@
           hasError = true;
         }
 
+        if (!consentPd.checked) {
+          consentError.textContent = 'Необходимо согласие на обработку персональных данных';
+          hasError = true;
+        }
+
         if (hasError) {
           return;
         }
@@ -435,6 +474,17 @@
         form.reset();
         updateAgeFields('adult');
       });
+      const cookieBanner = document.getElementById('cookie-banner');
+      const cookieAccept = document.getElementById('cookie-accept');
+
+      if (cookieBanner && cookieAccept && !localStorage.getItem('bk_vysota_cookie_ok')) {
+        cookieBanner.hidden = false;
+        cookieAccept.addEventListener('click', () => {
+          localStorage.setItem('bk_vysota_cookie_ok', '1');
+          cookieBanner.hidden = true;
+        });
+      }
+
     })();
   </script>
 </body>
